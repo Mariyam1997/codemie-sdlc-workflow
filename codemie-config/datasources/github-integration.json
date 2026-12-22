@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-22T16:01:39.869712",
+  "id": "277c8eea-330f-4017-958d-03ae5d443528",
+  "user_id": "f633c234-7437-4abc-9216-e41dc142eab6",
+  "alias": "git-2026-12-22_21-27",
+  "credential_type": "Git",
+  "setting_type": "user",
+  "update_date": "2026-12-22T16:01:39.869712",
+  "created_by": {
+    "id": "f633c234-7437-4abc-9216-e41dc142eab6",
+    "username": "shahemeena_mariyam@epam.com",
+    "name": "Shahemeena Mariyam"
+  },
+  "project_name": "shahemeena_mariyam@epam.com",
+  "default": false,
+  "credential_values": [
+    {
+      "key": "url",
+      "value": "https://github.com"
+    },
+    {
+      "key": "auth_type",
+      "value": "pat"
+    },
+    {
+      "key": "use_header_auth",
+      "value": false
+    },
+    {
+      "key": "alias",
+      "value": "git-2026-12-22_21-27"
+    },
+    {
+      "key": "provider",
+      "value": "github"
+    },
+    {
+      "key": "name",
+      "value": "github"
+    },
+    {
+      "key": "token",
+      "value": "**********"
+    }
+  ],
+  "setting_hash": null,
+  "is_global": false
+}
