@@ -1,3 +1,4 @@
+// Test implementation
 "use strict";
 
 const RATES_PER_USD = Object.freeze({
